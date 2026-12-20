@@ -13,7 +13,7 @@ public class ApiTests : IClassFixture<WebApplicationFactory<Program>>
     public async Task Health_ReturnsOk()
     {
         var response = await _client.GetAsync("/health");
-        Assert.Equal(HttpStatusCode.NotFound, response.StatusCode);
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
     }
 
     [Fact]
