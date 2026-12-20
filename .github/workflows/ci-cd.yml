@@ -32,7 +32,6 @@ jobs:
 
   test:
     name: Test
-    needs: build
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
@@ -44,7 +43,7 @@ jobs:
 
   deploy:
     name: Deploy
-    needs: test
+    needs: [build, test]
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
