@@ -43,3 +43,13 @@ app.Run();
 public record NewExpense(string Description, decimal Amount, string Category);
 
 public partial class Program { }
+// baseline measurement 1
+// baseline measurement 2
+// baseline measurement 3
+// baseline measurement 4
+// baseline measurement 5
+// improved measurement 1
+// improved measurement 2
+// improved measurement 3
+// improved measurement 4
+// improved measurement 5
